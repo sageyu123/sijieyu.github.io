@@ -18,3 +18,8 @@ package-lock.json
 
 # Ignore folders related to IDEs
 .vscode/
+
+# ignore files related to JetBrains IDEs and Sublime Text
+.idea/
+*.sublime-project
+*.sublime-workspace
