@@ -13,9 +13,9 @@ title                    : "Sijie Yu / Assistant Professor"
 title_separator          : "-"
 name                     : &name "Sijie Yu"
 description              : &description "Assistant Professor of Physics at NJIT, specializing in solar radio astronomy, coronal magnetic fields, and radio diagnostics of solar activity."
-url                      : "https://sijieyu.github.io" # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
+url                      : "https://sageyu123.github.io" # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "sijieyu/sijieyu.github.io"
+repository               : "sageyu123/sageyu123.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
